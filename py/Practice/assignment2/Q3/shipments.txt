@@ -1,0 +1,1 @@
+Sender: Huang, Weight: 123.0 kg, Receiver: Sun, Zone: Local, Fee: RM251.00

@@ -1,0 +1,14 @@
+1.
+The first loop:
+Aina|Local|2.0kg|RM9.00
+The scond loop:
+Danial|Express|1.5kg|RM16.75
+
+2.
+len(lines)=2
+repr(lines[0])="Aina|Local|2.0kg|RM9.00\n"
+will show the original characters of lines[0],so '\n' will be transformed into '\','n'
+
+3.
+Summary: RM16.75
+if re-run the code,the list we have wrote in the txt will be removed,because the open mode is 'w'
